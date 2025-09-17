@@ -1,0 +1,126 @@
+ body {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  background: #0d0d0d;
+  color: #e0e0e0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #111;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 20px;
+  color: #00ff99;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #00ccff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: #e0e0e0;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00ff99;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: url("assets/hacker-bg.jpg") center/cover no-repeat;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #00ff99;
+  text-shadow: 0 0 10px #00ff99;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 15px;
+  background: #00ccff;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #00ff99;
+}
+
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+h2 {
+  color: #00ff99;
+  margin-bottom: 20px;
+}
+
+.domains {
+  list-style: none;
+  padding: 0;
+}
+
+.domains li {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.fee {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #00ccff;
+}
+
+form {
+  max-width: 400px;
+  margin: auto;
+}
+
+form input {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 4px;
+  color: white;
+}
+
+form button {
+  width: 100%;
+}
+
+footer {
+  background: #111;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
